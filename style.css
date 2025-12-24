@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: url("bg.jpg") no-repeat center center/cover;
+}
+
+.overlay {
+    height: 100vh;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app {
+    background: rgba(136, 178, 206, 0.9);
+    padding: 25px;
+    border-radius: 12px;
+    width: 350px;
+    text-align: center;
+}
+
+.search {
+    display: flex;
+    gap: 8px;
+    margin: 15px 0;
+}
+
+.search input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ffffff;
+}
+
+.search button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    background: #083e70;
+    color: rgb(248, 248, 248);
+    cursor: pointer;
+}
+
+.current {
+    margin: 15px 0;
+}
+
+.current img {
+    width: 64px;
+}
+
+.forecast {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.day {
+    background: #c4dbed;
+    padding: 8px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.day img {
+    width: 40px;
+}
